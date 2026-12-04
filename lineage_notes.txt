@@ -1842,9 +1842,9 @@ RF.5.1	Alias of B.1.1.529.2.86.1.1.16.1.7.9.1.1.1.1.5.1, ORF1a:K1763N, ORF1a:A39
 RF.5.2	Alias of B.1.1.529.2.86.1.1.16.1.7.9.1.1.1.1.5.2, N:T362I, ORF1a:P1640S, ORF1a:A2850V
 RF.5.3	Alias of B.1.1.529.2.86.1.1.16.1.7.9.1.1.1.1.5.3, ORF3a:L52F, from sars-cov-2-variants/lineage-proposals#3362
 RF.5.3.1	Alias of B.1.1.529.2.86.1.1.16.1.7.9.1.1.1.1.5.3.1, S:V1264L, from sars-cov-2-variants/lineage-proposals#3464
-RF.5.3.2	Alias of B.1.1.529.2.86.1.1.16.1.7.9.1.1.1.1.5.3.2, S:Q134K
+RF.5.3.2	Alias of B.1.1.529.2.86.1.1.16.1.7.9.1.1.1.1.5.3.2, S:Q134K, from sars-cov-2-variants/lineage-proposals#3502
 RF.5.4	Alias of B.1.1.529.2.86.1.1.16.1.7.9.1.1.1.1.5.4, ORF1a:T1638N, ORF1b:T730I, from sars-cov-2-variants/lineage-proposals#3465
-RF.5.4.1	Alias of B.1.1.529.2.86.1.1.16.1.7.9.1.1.1.1.5.4.1, N:R204Q, ORF3a:P42L
+RF.5.4.1	Alias of B.1.1.529.2.86.1.1.16.1.7.9.1.1.1.1.5.4.1, N:R204Q, ORF3a:P42L, from sars-cov-2-variants/lineage-proposals#3465
 RF.5.4.2	Alias of B.1.1.529.2.86.1.1.16.1.7.9.1.1.1.1.5.4.2, ORF1a:P2018L, ORF1a:T2154I
 RF.6	Alias of B.1.1.529.2.86.1.1.16.1.7.9.1.1.1.1.6, C1997T, T23047C, from sars-cov-2-variants/lineage-proposals#3496
 PY.1.2	Alias of B.1.1.529.2.86.1.1.16.1.7.9.1.1.2, ORF1a:F2173L, ORF8:A51V
@@ -5031,7 +5031,11 @@ PQ.2.1.11	Alias of XDV.1.5.1.1.8.1.2.1.11, S:S680P, S:H954Y, most with ORF1a:Y21
 SZ.1	Alias of XDV.1.5.1.1.8.1.2.1.11.1, S:I569V on C28657T branch, from sars-cov-2-variants/lineage-proposals#3389
 SZ.2	Alias of XDV.1.5.1.1.8.1.2.1.11.2, C1594T on C28657T branch
 SZ.3	Alias of XDV.1.5.1.1.8.1.2.1.11.3, S:H445P, from sars-cov-2-variants/lineage-proposals#3459
-SZ.3.1	Alias of XDV.1.5.1.1.8.1.2.1.11.3.1, S:D420N, ORF1a:R1464W, from sars-cov-2-variants/lineage-proposals#3459
+SZ.3.1	Alias of XDV.1.5.1.1.8.1.2.1.11.3.1, S:D420N, from sars-cov-2-variants/lineage-proposals#3459
+SZ.3.1.1	Alias of XDV.1.5.1.1.8.1.2.1.11.3.1.1, ORF1a:T1788M, C25854T, on ORF1a:R1464W branch
+TN.1	Alias of XDV.1.5.1.1.8.1.2.1.11.3.1.1.1, S:I934V, from sars-cov-2-variants/lineage-proposals#3459
+SZ.3.1.2	Alias of XDV.1.5.1.1.8.1.2.1.11.3.1.2, ORF1a:E444V, on ORF1a:P2046S branch, from sars-cov-2-variants/lineage-proposals#3548
+SZ.3.1.3	Alias of XDV.1.5.1.1.8.1.2.1.11.3.1.3, ORF1b:P1821S, on ORF1a:P2046S branch
 SZ.4	Alias of XDV.1.5.1.1.8.1.2.1.11.4, S:Q1201H
 PQ.2.1.12	Alias of XDV.1.5.1.1.8.1.2.1.12, C6268T, T6376C
 PQ.2.1.13	Alias of XDV.1.5.1.1.8.1.2.1.13, S:S98F, S:W152R, Canada
@@ -5068,9 +5072,9 @@ PQ.2.8	Alias of XDV.1.5.1.1.8.1.2.8, C8344T
 PQ.2.8.1	Alias of XDV.1.5.1.1.8.1.2.8.1, S:H445P, from sars-cov-2-variants/lineage-proposals#2803
 RC.1	Alias of XDV.1.5.1.1.8.1.2.8.1.1, S:I478T (rev), from sars-cov-2-variants/lineage-proposals#3096
 RC.1.1	Alias of XDV.1.5.1.1.8.1.2.8.1.1.1, T7087C
-RC.1.2	Alias of XDV.1.5.1.1.8.1.2.8.1.1.2, S:A623S
+RC.1.2	Alias of XDV.1.5.1.1.8.1.2.8.1.1.2, S:A623S, from sars-cov-2-variants/lineage-proposals#3375
 RC.1.3	Alias of XDV.1.5.1.1.8.1.2.8.1.1.3, C11653T
-RC.1.4	Alias of XDV.1.5.1.1.8.1.2.8.1.1.4, S:D253G, ORF1b:T1774I
+RC.1.4	Alias of XDV.1.5.1.1.8.1.2.8.1.1.4, S:D253G, ORF1b:T1774I, from sars-cov-2-variants/lineage-proposals#3461
 RC.2	Alias of XDV.1.5.1.1.8.1.2.8.1.2, ORF1a:K958R
 RC.2.1	Alias of XDV.1.5.1.1.8.1.2.8.1.2.1, S:S680Y, from sars-cov-2-variants/lineage-proposals#3045
 RC.3	Alias of XDV.1.5.1.1.8.1.2.8.1.3, C21952T
@@ -5167,9 +5171,11 @@ SV.1	Alias of XDV.1.5.1.1.8.1.16.1.1.1, ORF3a:A23S, from sars-cov-2-variants/lin
 SV.1.1	Alias of XDV.1.5.1.1.8.1.16.1.1.1.1, S:Q677H, from sars-cov-2-variants/lineage-proposals#3386
 SV.1.2	Alias of XDV.1.5.1.1.8.1.16.1.1.1.2, S:K679R, N:G243C, from sars-cov-2-variants/lineage-proposals#3386
 SV.1.2.1	Alias of XDV.1.5.1.1.8.1.16.1.1.1.2.1, S:R346K, from sars-cov-2-variants/lineage-proposals#3386
+SV.1.2.2	Alias of XDV.1.5.1.1.8.1.16.1.1.1.2.2, C601T, C7165T, T17895C, T23605C
+TM.1	Alias of XDV.1.5.1.1.8.1.16.1.1.1.2.2.1, S:H445P
 SV.1.3	Alias of XDV.1.5.1.1.8.1.16.1.1.1.3, ORF1a:P804S, C21811T
 SV.1.4	Alias of XDV.1.5.1.1.8.1.16.1.1.1.4, T15297C
-SV.1.4.1	Alias of XDV.1.5.1.1.8.1.16.1.1.1.4.1, S:H445P
+SV.1.4.1	Alias of XDV.1.5.1.1.8.1.16.1.1.1.4.1, S:H445P, from sars-cov-2-variants/lineage-proposals#3386
 SV.1.5	Alias of XDV.1.5.1.1.8.1.16.1.1.1.5, T16542C
 SV.1.6	Alias of XDV.1.5.1.1.8.1.16.1.1.1.6, C2197T
 SV.2	Alias of XDV.1.5.1.1.8.1.16.1.1.2, ORF1a:A687T, from sars-cov-2-variants/lineage-proposals#3386
@@ -5178,16 +5184,16 @@ SV.2.2	Alias of XDV.1.5.1.1.8.1.16.1.1.2.2, S:N641K, from sars-cov-2-variants/li
 SV.2.3	Alias of XDV.1.5.1.1.8.1.16.1.1.2.3, C15024T, Singapore
 SV.2.4	Alias of XDV.1.5.1.1.8.1.16.1.1.2.4, S:H445Q
 SV.2.5	Alias of XDV.1.5.1.1.8.1.16.1.1.2.5, S:R346T, ORF1a:P1803H
-SV.2.6	Alias of XDV.1.5.1.1.8.1.16.1.1.2.6, ORF1b:P2256S, ORF10:Q29*
-SV.2.6.1	Alias of XDV.1.5.1.1.8.1.16.1.1.2.6.1, S:R346K
-SV.2.7	Alias of XDV.1.5.1.1.8.1.16.1.1.2.7, S:P793S
+SV.2.6	Alias of XDV.1.5.1.1.8.1.16.1.1.2.6, ORF1b:P2256S, ORF10:Q29*, from sars-cov-2-variants/lineage-proposals#3386
+SV.2.6.1	Alias of XDV.1.5.1.1.8.1.16.1.1.2.6.1, S:R346K, from sars-cov-2-variants/lineage-proposals#3386
+SV.2.7	Alias of XDV.1.5.1.1.8.1.16.1.1.2.7, S:P793S, from sars-cov-2-variants/lineage-proposals#3386
 SV.2.8	Alias of XDV.1.5.1.1.8.1.16.1.1.2.8, ORF1b:P864S
 SV.3	Alias of XDV.1.5.1.1.8.1.16.1.1.3, ORF1b:P1664T, ORF1b:G1903S, ORF1b:K2063N, from sars-cov-2-variants/lineage-proposals#3386
 SV.4	Alias of XDV.1.5.1.1.8.1.16.1.1.4, ORF1a:T1001I, from sars-cov-2-variants/lineage-proposals#3386
 SV.4.1	Alias of XDV.1.5.1.1.8.1.16.1.1.4.1, S:S256L, ORF1a:T2166I, from sars-cov-2-variants/lineage-proposals#3386
 SV.4.2	Alias of XDV.1.5.1.1.8.1.16.1.1.4.2, S:S680F, N:T379N, from sars-cov-2-variants/lineage-proposals#3386
 SV.4.3	Alias of XDV.1.5.1.1.8.1.16.1.1.4.3, S:H445P, ORF1b:T2537I, from sars-cov-2-variants/lineage-proposals#3386
-SV.5	Alias of XDV.1.5.1.1.8.1.16.1.1.5, S:H445P, ORF1a:A698V
+SV.5	Alias of XDV.1.5.1.1.8.1.16.1.1.5, S:H445P, ORF1a:A698V, from sars-cov-2-variants/lineage-proposals#3386
 PQ.17	Alias of XDV.1.5.1.1.8.1.17, S:I478T (rev) on polytomy, from sars-cov-2-variants/lineage-proposals#2594
 PQ.17.1	Alias of XDV.1.5.1.1.8.1.17.1, C7834T, C29708T
 PQ.17.2	Alias of XDV.1.5.1.1.8.1.17.2, ORF1a:A4257V
@@ -5202,14 +5208,14 @@ PQ.17.7.2	Alias of XDV.1.5.1.1.8.1.17.7.2, S:H445P, on A26046G branch, South Kor
 RK.1	Alias of XDV.1.5.1.1.8.1.17.7.2.1, S:D420N, most with A12088G, from sars-cov-2-variants/lineage-proposals#2980
 RK.1.1	Alias of XDV.1.5.1.1.8.1.17.7.2.1.1, N:G238V, pre-A12088G
 RK.1.2	Alias of XDV.1.5.1.1.8.1.17.7.2.1.2, G7561A, T25345C
-RK.1.2.1	Alias of XDV.1.5.1.1.8.1.17.7.2.1.2.1, S:S446N, C11620T, on C7006T, T15264C, C18804T branch
+RK.1.2.1	Alias of XDV.1.5.1.1.8.1.17.7.2.1.2.1, S:S446N, C11620T, on C7006T, T15264C, C18804T branch, from sars-cov-2-variants/lineage-proposals#3522
 RK.1.2.2	Alias of XDV.1.5.1.1.8.1.17.7.2.1.2.2, C1909T, C4999T, on C7006T, T15264C, C18804T branch
 RK.1.2.3	Alias of XDV.1.5.1.1.8.1.17.7.2.1.2.3, C5281T, on C7006T, T15264C, C18804T branch
 RK.1.3	Alias of XDV.1.5.1.1.8.1.17.7.2.1.3, C16806T
-RK.1.3.1	Alias of XDV.1.5.1.1.8.1.17.7.2.1.3.1, S:A1174V
+RK.1.3.1	Alias of XDV.1.5.1.1.8.1.17.7.2.1.3.1, S:A1174V, from sars-cov-2-variants/lineage-proposals#3437
 RK.1.4	Alias of XDV.1.5.1.1.8.1.17.7.2.1.4, ORF1a:R724S, C1288T, G24928T
-RK.1.5	Alias of XDV.1.5.1.1.8.1.17.7.2.1.5, ORF3a:Q57H
-RK.1.6	Alias of XDV.1.5.1.1.8.1.17.7.2.1.6, N:R40C, ORF1a:G3578S, ORF1b:V1706I, ORF1b:T1896S
+RK.1.5	Alias of XDV.1.5.1.1.8.1.17.7.2.1.5, ORF3a:Q57H, from sars-cov-2-variants/lineage-proposals#3487
+RK.1.6	Alias of XDV.1.5.1.1.8.1.17.7.2.1.6, N:R40C, ORF1a:G3578S, ORF1b:V1706I, ORF1b:T1896S, from sars-cov-2-variants/lineage-proposals#3430
 PQ.17.8	Alias of XDV.1.5.1.1.8.1.17.8, S:A701V, S:P809S, ORF7a:L20F, from #3125
 PQ.17.9	Alias of XDV.1.5.1.1.8.1.17.9, ORF3a:P240L, T15009C, from sars-cov-2-variants/lineage-proposals#2597
 PQ.17.10	Alias of XDV.1.5.1.1.8.1.17.10, T4441C
@@ -5519,7 +5525,7 @@ XFG.1.1	S:W452R (rev), ORF7a:V8A (rev), M:V104L, from sars-cov-2-variants/lineag
 XFG.1.1.1	ORF7a:A13S
 RP.1	Alias of XFG.1.1.1.1, S:D1146G, C2065T, A16890G, from sars-cov-2-variants/lineage-proposals#3128
 RP.2	Alias of XFG.1.1.1.2, S:T307I, from sars-cov-2-variants/lineage-proposals#3189
-RP.2.1	Alias of XFG.1.1.1.2.1, S:L1143F
+RP.3	Alias of XFG.1.1.1.3, S:L1143F, from sars-cov-2-variants/lineage-proposals#3475
 XFG.1.1.2	S:A688V
 XFG.1.1.3	S:E156D, from sars-cov-2-variants/lineage-proposals#3329
 XFG.1.1.4	ORF1b:A1643T
@@ -5534,7 +5540,7 @@ XFG.1.1.10	C6196T
 XFG.1.1.11	C23086T
 XFG.1.1.12	ORF1a:T1474I
 XFG.1.1.13	T22669C
-TL.1	Alias of XFG.1.1.13.1, S:L441R, C5497T
+TL.1	Alias of XFG.1.1.13.1, S:L441R, C5497T, from sars-cov-2-variants/lineage-proposals#3541
 XFG.1.2	C16111T
 XFG.1.3	ORF7a:I10V
 XFG.2	N:V270L, ORF1b:K2557R, on C20178T branch, USA-NY, from sars-cov-2-variants/lineage-proposals#2553
@@ -5599,7 +5605,7 @@ SD.1	Alias of XFG.3.4.1.2.2.1.1, ORF1b:V2371L
 SD.1.1	Alias of XFG.3.4.1.2.2.1.1.1, T7441C, C20148T
 QF.2.2.2	Alias of XFG.3.4.1.2.2.2, C26873T
 QF.2.3	Alias of XFG.3.4.1.2.3, C13247T
-QF.2.3.1	Alias of XFG.3.4.1.2.3.1, S:N641K
+QF.2.3.1	Alias of XFG.3.4.1.2.3.1, S:N641K, from sars-cov-2-variants/lineage-proposals#3490
 QF.2.4	Alias of XFG.3.4.1.2.4, C21811T
 QF.2.5	Alias of XFG.3.4.1.2.5, C23191T
 QF.2.6	Alias of XFG.3.4.1.2.6, ORF7b:L32F
@@ -5747,7 +5753,7 @@ SC.1	Alias of XFG.6.2.1.1, C10228T
 XFG.6.2.2	A18585T
 SB.1	Alias of XFG.6.2.2.1, T21414C, from sars-cov-2-variants/lineage-proposals#3228
 SB.1.1	Alias of XFG.6.2.2.1.1, S:A435S, S:ins16KPLF, from sars-cov-2-variants/lineage-proposals#3275
-SB.1.1.1	Alias of XFG.6.2.2.1.1.1, S:K679R
+SB.1.1.1	Alias of XFG.6.2.2.1.1.1, S:K679R, from sars-cov-2-variants/lineage-proposals#3530
 XFG.6.2.3	C9226T
 SU.1	Alias of XFG.6.2.3.1, S:S680P, N:T282I, from sars-cov-2-variants/lineage-proposals#3381
 XFG.6.3	T8359C
@@ -5771,9 +5777,9 @@ XFG.6.11	ORF1b:G1772S
 XFG.6.12	G2875A
 XFG.6.13	S:K529T, S:N532K, Australia, from sars-cov-2-variants/lineage-proposals#3302
 XFG.6.13.1	S:K679N, from sars-cov-2-variants/lineage-proposals#3302
-TH.1	Alias of XFG.6.13.1, S:Q675H
+TH.1	Alias of XFG.6.13.1, S:Q675H, from sars-cov-2-variants/lineage-proposals#3524
 XFG.6.13.2	S:S680P, ORF1a:A2832V, from sars-cov-2-variants/lineage-proposals#3471
-TG.1	Alias of XFG.6.13.2.1, S:K147E
+TG.1	Alias of XFG.6.13.2.1, S:K147E, from sars-cov-2-variants/lineage-proposals#3526
 XFG.6.14	S:S680P, ORF1a:S538L, from sars-cov-2-variants/lineage-proposals#3202
 XFG.6.14.1	S:S446N, from sars-cov-2-variants/lineage-proposals#3441
 TC.1	Alias of XFG.6.14.1.1, S:D936H, from sars-cov-2-variants/lineage-proposals#3476
@@ -5869,11 +5875,11 @@ RV.1.1.1	Alias of XFG.23.1.3.1.1.1, N:A152S
 RV.1.2	Alias of XFG.23.1.3.1.2, N:T271I, ORF1a:V2100I
 RV.1.3	Alias of XFG.23.1.3.1.3, ORF1b:V839I, ORF1a:T2087I, from sars-cov-2-variants/lineage-proposals#3388
 RV.1.4	Alias of XFG.23.1.3.1.4, ORF1a:V757I, ORF1b:M1719T
-RV.1.5	Alias of XFG.23.1.3.1.5, S:V1264L, ORF1b:H1854Y
+RV.1.5	Alias of XFG.23.1.3.1.5, S:V1264L, ORF1b:H1854Y, from sars-cov-2-variants/lineage-proposals#3494
 RV.2	Alias of XFG.23.1.3.2, T24412C
 RV.2.1	Alias of XFG.23.1.3.2.1, S:V1264L, from sars-cov-2-variants/lineage-proposals#3285
-RV.2.1.1	Alias of XFG.23.1.3.2.1.1, S:S446D (A22898G, G22899A), ORF1b:T794I
-TK.1	Alias of XFG.23.1.3.2.1.1.1, S:K679N, A26148G
+RV.2.1.1	Alias of XFG.23.1.3.2.1.1, S:S446D (A22898G, G22899A), ORF1b:T794I, from sars-cov-2-variants/lineage-proposals#3525
+TK.1	Alias of XFG.23.1.3.2.1.1.1, S:K679N, A26148G, from sars-cov-2-variants/lineage-proposals#3537
 RV.3	Alias of XFG.23.1.3.3, N:E136D
 XFG.23.1.4	S:W258R, ORF1a:A2855V, ORF3a:T89I, from sars-cov-2-variants/lineage-proposals#3039
 XFG.23.1.5	ORF1a:S944L, ORF3a:S74F, from sars-cov-2-variants/lineage-proposals#2968
@@ -5972,10 +5978,10 @@ XFZ.3	ORF1a:T1638I, C19170T, T4330C, C2221T, A7864G
 XFZ.4	T394C, C920T, T5479C, C11962T, C18744T, A19212G
 XFZ.4.1	S:T572I
 XFZ.4.1.1	A29122G
-XFZ.4.1.2	S:P793S
+XFZ.4.1.2	S:P793S, from sars-cov-2-variants/lineage-proposals#3529
 XFZ.5	ORF1a:A591V
-XFZ.5.1	S:S446D, ORF1a:S2103F
-XFZ.6	S:K147Q
+XFZ.5.1	S:S446D, ORF1a:S2103F, from sars-cov-2-variants/lineage-proposals#3484
+XFZ.6	S:K147Q, from sars-cov-2-variants/lineage-proposals#3512
 XGA	Recombinant lineage of XFJ.4.1, PY.1, XFG.6.2 (breakpoints 15661-18251, 19030-20177), from #3077
 XGA.1	C25578T
 XGA.2	C8140T
@@ -6299,6 +6305,8 @@ XHE	Recombinant lineage of PQ.16.1.1, PQ.2.7 (breakpoint 22995-25461)
 *KP.2.14.1	Redesignated as KP.2.14: there's no good evidence for KP.2.14 lacking S:T22N in any sequences. Hence make KP.2.14.1 -> KP.2.14 and require S:T22N
 *PC.2	Redesignated as LF.7.9, S:L441R, S:H445P, Wales/Scotland, from sars-cov-2-variants/lineage-proposals#2395
 *MC.34	Withdrawn: Alias of B.1.1.529.2.86.1.1.11.1.3.1.1.34, A29716T (29716 in UTR masked by pangolin)
+*RP.2.1	Alias of XFG.1.1.1.2.1, S:L1143F - withdrawn and redesignated as RP.3 because it doesn't actually have RP.2's defining S:T307I
 *XFG.20	Withdrawn: C10615T (didn't realize it was a dropout branch of XFG.3 when designating)
 *XFG.3.31.1	Withdrawn: only one sequence had S:K554E
 *QW.2	Redesignated as XFG.5.4.2
+
