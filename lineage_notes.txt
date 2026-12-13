@@ -5769,6 +5769,7 @@ XFG.6.5	C23758T
 XFG.6.5.1	S:S680Y, UK
 ST.1	Alias of XFG.6.5.1.1, S:A435S, from sars-cov-2-variants/lineage-proposals#3338
 ST.1.1	Alias of XFG.6.5.1.1.1, ORF3a:R6K, ORF3a:K21N, from #3259
+ST.1.2	Alias of XFG.6.5.1.1.2, ORF8:I9N, from #3292
 XFG.6.6	ORF1a:T1881I, ORF3a:L94F, ORF3a:A110V, ORF10:N22D, from sars-cov-2-variants/lineage-proposals#2987
 XFG.6.7	ORF1b:A1291V, USA
 XFG.6.8	C583T, T6673C
