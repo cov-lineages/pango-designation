@@ -1843,6 +1843,8 @@ RF.5.2	Alias of B.1.1.529.2.86.1.1.16.1.7.9.1.1.1.1.5.2, N:T362I, ORF1a:P1640S, 
 RF.5.3	Alias of B.1.1.529.2.86.1.1.16.1.7.9.1.1.1.1.5.3, ORF3a:L52F, from sars-cov-2-variants/lineage-proposals#3362
 RF.5.3.1	Alias of B.1.1.529.2.86.1.1.16.1.7.9.1.1.1.1.5.3.1, S:V1264L, from sars-cov-2-variants/lineage-proposals#3464
 RF.5.3.2	Alias of B.1.1.529.2.86.1.1.16.1.7.9.1.1.1.1.5.3.2, S:Q134K, from sars-cov-2-variants/lineage-proposals#3502
+RF.5.3.3	Alias of B.1.1.529.2.86.1.1.16.1.7.9.1.1.1.1.5.3.3, S:N417T, ORF1a:T4083M, from #3273
+RF.5.3.4	Alias of B.1.1.529.2.86.1.1.16.1.7.9.1.1.1.1.5.3.4, S:P251S, from #3265
 RF.5.4	Alias of B.1.1.529.2.86.1.1.16.1.7.9.1.1.1.1.5.4, ORF1a:T1638N, ORF1b:T730I, from sars-cov-2-variants/lineage-proposals#3465
 RF.5.4.1	Alias of B.1.1.529.2.86.1.1.16.1.7.9.1.1.1.1.5.4.1, N:R204Q, ORF3a:P42L, from sars-cov-2-variants/lineage-proposals#3465
 RF.5.4.2	Alias of B.1.1.529.2.86.1.1.16.1.7.9.1.1.1.1.5.4.2, ORF1a:P2018L, ORF1a:T2154I
