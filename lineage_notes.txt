@@ -5765,7 +5765,9 @@ SC.1	Alias of XFG.6.2.1.1, C10228T
 XFG.6.2.2	A18585T
 SB.1	Alias of XFG.6.2.2.1, T21414C, from sars-cov-2-variants/lineage-proposals#3228
 SB.1.1	Alias of XFG.6.2.2.1.1, S:A435S, S:ins16KPLF, from sars-cov-2-variants/lineage-proposals#3275
-SB.1.1.1	Alias of XFG.6.2.2.1.1.1, S:K679R, from sars-cov-2-variants/lineage-proposals#3530
+SB.1.1.1	Alias of XFG.6.2.2.1.1.1, S:K679R, ORF3a:S26L, from sars-cov-2-variants/lineage-proposals#3530
+TR.1	Alias of XFG.6.2.2.1.1.1.1, S:R679K (rev), S:S680Y
+SB.1.1.2	Alias of XFG.6.2.2.1.1.2, S:R182I
 XFG.6.2.3	C9226T
 SU.1	Alias of XFG.6.2.3.1, S:S680P, N:T282I, from sars-cov-2-variants/lineage-proposals#3381
 XFG.6.3	T8359C
