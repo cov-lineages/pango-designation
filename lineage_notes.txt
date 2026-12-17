@@ -2248,6 +2248,8 @@ RE.2.3	Alias of B.1.1.529.3.2.2.2.3, ORF1a:T2648N, ORF1a:T4065I, on A10864G bran
 RE.2.4	Alias of B.1.1.529.3.2.2.2.4, N:N126K, from sars-cov-2-variants/lineage-proposals#3093
 RE.2.4.1	Alias of B.1.1.529.3.2.2.2.4.1, C4276T, C4540T, C8311T, C15240T, C23185T, C29769T, from sars-cov-2-variants/lineage-proposals#3368
 RE.2.5	Alias of B.1.1.529.3.2.2.2.5, ORF1a:A2593V, ORF1a:A2785V, ORF1a:P3504L, USA, from sars-cov-2-variants/lineage-proposals#3093
+RE.2.5.1	Alias of B.1.1.529.3.2.2.2.5.1, C4084T
+RE.2.5.2	Alias of B.1.1.529.3.2.2.2.5.2, C6730T
 RE.3	Alias of B.1.1.529.3.2.2.3, ORF1b:T2084I, from sars-cov-2-variants/lineage-proposals#3093
 RE.3.1	Alias of B.1.1.529.3.2.2.3.1, ORF1a:L3796I, ORF1b:L1681F
 RE.4	Alias of B.1.1.529.3.2.2.4, S:D1084Y, N:H300Y, South Africa/Portugal, from sars-cov-2-variants/lineage-proposals#3093
