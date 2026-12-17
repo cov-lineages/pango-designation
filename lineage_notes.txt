@@ -5189,6 +5189,7 @@ SV.1.6	Alias of XDV.1.5.1.1.8.1.16.1.1.1.6, C2197T
 SV.2	Alias of XDV.1.5.1.1.8.1.16.1.1.2, ORF1a:A687T, from sars-cov-2-variants/lineage-proposals#3386
 SV.2.1	Alias of XDV.1.5.1.1.8.1.16.1.1.2.1, S:I1216V, from sars-cov-2-variants/lineage-proposals#3436
 SV.2.2	Alias of XDV.1.5.1.1.8.1.16.1.1.2.2, S:N641K, from sars-cov-2-variants/lineage-proposals#3386
+SV.2.2.1	Alias of XDV.1.5.1.1.8.1.16.1.1.2.2.1, S:H445P, ORF1a:P959S, ORF1a:G963D
 SV.2.3	Alias of XDV.1.5.1.1.8.1.16.1.1.2.3, C15024T, Singapore
 SV.2.4	Alias of XDV.1.5.1.1.8.1.16.1.1.2.4, S:H445Q
 SV.2.5	Alias of XDV.1.5.1.1.8.1.16.1.1.2.5, S:R346T, ORF1a:P1803H
