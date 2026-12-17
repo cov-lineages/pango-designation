@@ -5202,6 +5202,7 @@ SV.4.1	Alias of XDV.1.5.1.1.8.1.16.1.1.4.1, S:S256L, ORF1a:T2166I, from sars-cov
 SV.4.2	Alias of XDV.1.5.1.1.8.1.16.1.1.4.2, S:S680F, N:T379N, from sars-cov-2-variants/lineage-proposals#3386
 SV.4.3	Alias of XDV.1.5.1.1.8.1.16.1.1.4.3, S:H445P, ORF1b:T2537I, from sars-cov-2-variants/lineage-proposals#3386
 SV.5	Alias of XDV.1.5.1.1.8.1.16.1.1.5, S:H445P, ORF1a:A698V, from sars-cov-2-variants/lineage-proposals#3386
+SV.5.1	Alias of XDV.1.5.1.1.8.1.16.1.1.5.1, S:T478I (rev)
 PQ.17	Alias of XDV.1.5.1.1.8.1.17, S:I478T (rev) on polytomy, from sars-cov-2-variants/lineage-proposals#2594
 PQ.17.1	Alias of XDV.1.5.1.1.8.1.17.1, C7834T, C29708T
 PQ.17.2	Alias of XDV.1.5.1.1.8.1.17.2, ORF1a:A4257V
