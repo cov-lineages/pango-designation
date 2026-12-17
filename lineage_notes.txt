@@ -5714,7 +5714,7 @@ XFG.4.1.3	C2509T
 QY.1	Alias of XFG.4.1.3.1, S:R683Q, ORF7a:L12H, India
 QY.2	Alias of XFG.4.1.3.2, C18981T
 QY.2.1	Alias of XFG.4.1.3.2.1, S:A435S, N:L221F, Brazil, from sars-cov-2-variants/lineage-proposals#3041
-QY.2.1.1	Alias of XFG.4.1.3.2.1.1, S:Q677H, from sars-cov-2-variants/lineage-proposals#3041
+QY.2.1.1	Alias of XFG.4.1.3.2.1.1, S:Q677H, S:S704L, ORF1a:T5941I, from sars-cov-2-variants/lineage-proposals#3041
 QY.2.1.2	Alias of XFG.4.1.3.2.1.2, ORF1a:T1241I
 QY.2.2	Alias of XFG.4.1.3.2.2, ORF1a:P1640L
 QY.2.2.1	Alias of XFG.4.1.3.2.2.1, S:S680F, New Zealand/Australia, from sars-cov-2-variants/lineage-proposals#3238
