@@ -2238,6 +2238,8 @@ RT.2	Alias of B.1.1.529.3.2.2.2.2.4.2, ORF1b:P1161S, from sars-cov-2-variants/li
 RE.2.2.5	Alias of B.1.1.529.3.2.2.2.2.5, C4438T
 RE.2.2.6	Alias of B.1.1.529.3.2.2.2.2.6, ORF1a:Q998H
 RE.2.2.7	Alias of B.1.1.529.3.2.2.2.2.7, S:K300R, on ORF1a:G30D branch, after T1177C, from sars-cov-2-variants/lineage-proposals#3093
+TP.1	Alias of B.1.1.529.3.2.2.2.2.7.1, S:C1247F, ORF1a:N375D, ORF1a:S1857L, ORF1a:V4260L, ORF1a:S4398L
+TP.1.1	Alias of B.1.1.529.3.2.2.2.2.7.1.1, S:M153I, S:A445S
 RE.2.2.8	Alias of B.1.1.529.3.2.2.2.2.8, S:T827I, on C10726T branch, after T1177C, from sars-cov-2-variants/lineage-proposals#3093
 RE.2.2.9	Alias of B.1.1.529.3.2.2.2.2.9, T17007C, from sars-cov-2-variants/lineage-proposals#3093
 SQ.1	Alias of B.1.1.529.3.2.2.2.2.9.1, Orf9b:R47P , from sars-cov-2-variants/lineage-proposals#3093
