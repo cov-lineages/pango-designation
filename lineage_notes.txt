@@ -5221,6 +5221,8 @@ RK.1.2	Alias of XDV.1.5.1.1.8.1.17.7.2.1.2, G7561A, T25345C
 RK.1.2.1	Alias of XDV.1.5.1.1.8.1.17.7.2.1.2.1, S:S446N, C11620T, on C7006T, T15264C, C18804T branch, from sars-cov-2-variants/lineage-proposals#3522
 RK.1.2.2	Alias of XDV.1.5.1.1.8.1.17.7.2.1.2.2, C1909T, C4999T, on C7006T, T15264C, C18804T branch
 RK.1.2.3	Alias of XDV.1.5.1.1.8.1.17.7.2.1.2.3, C5281T, on C7006T, T15264C, C18804T branch
+RK.1.2.4	Alias of XDV.1.5.1.1.8.1.17.7.2.1.2.4, N:M322I, S:K679R
+TQ.1	Alias of XDV.1.5.1.1.8.1.17.7.2.1.2.4.1, S:S680F
 RK.1.3	Alias of XDV.1.5.1.1.8.1.17.7.2.1.3, C16806T
 RK.1.3.1	Alias of XDV.1.5.1.1.8.1.17.7.2.1.3.1, S:A1174V, from sars-cov-2-variants/lineage-proposals#3437
 RK.1.4	Alias of XDV.1.5.1.1.8.1.17.7.2.1.4, ORF1a:R724S, C1288T, G24928T
