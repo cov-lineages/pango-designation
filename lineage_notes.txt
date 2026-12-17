@@ -5944,6 +5944,9 @@ RW.1.1	Alias of XFJ.3.1.2.1.1, S:A435S, from sars-cov-2-variants/lineage-proposa
 RW.1.1.1	Alias of XFJ.3.1.2.1.1.1, ORF1a:V2276G
 RW.1.1.2	Alias of XFJ.3.1.2.1.1.2, T8719C
 RW.1.1.3	Alias of XFJ.3.1.2.1.1.3, C25413T
+RW.1.1.4	Alias of XFJ.3.1.2.1.1.4, S:K444R, on ORF1a:I2490L
+RW.1.1.5	Alias of XFJ.3.1.2.1.1.5, S:R182G, on ORF1a:I2490L
+RW.1.1.6	Alias of XFJ.3.1.2.1.1.6, S:K679R, on ORF1a:I2490L
 XFJ.3.1.3	ORF1a:H1108Y
 XFJ.3.1.4	A19890G
 XFJ.3.2	ORF1b:A241T
@@ -6034,6 +6037,7 @@ XHB	Recombinant lineage of PY.1.1, RV.1.1.1 (breakpoint 4902-5811), from sars-co
 XHC	Recombinant lineage of XFG.5.4.1, RF.5.2 (breakpoint 9593-10038), from sars-cov-2-variants/lineage-proposals#3479
 XHD	Recombinant lineage of XFG.3.4.1, NB.1.8.1 (breakpoint 25793–28432)
 XHE	Recombinant lineage of PQ.16.1.1, PQ.2.7 (breakpoint 22995-25461)
+XHF	Recombinant lineage of TA.1, RV.1.1.1 (breakpoint 23599-24603), from #3613
 *A.2.1	Withdrawn: Lineage with sequences predominantly from Panama
 *A.8	Withdrawn: Indian lineage merged with A.9
 *A.10	Withdrawn: Spanish lineage reassigned to A.5
