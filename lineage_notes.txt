@@ -2254,6 +2254,8 @@ RE.2.4.1	Alias of B.1.1.529.3.2.2.2.4.1, C4276T, C4540T, C8311T, C15240T, C23185
 RE.2.5	Alias of B.1.1.529.3.2.2.2.5, ORF1a:A2593V, ORF1a:A2785V, ORF1a:P3504L, USA, from sars-cov-2-variants/lineage-proposals#3093
 RE.2.5.1	Alias of B.1.1.529.3.2.2.2.5.1, C4084T
 RE.2.5.2	Alias of B.1.1.529.3.2.2.2.5.2, C6730T
+RE.2.6	Alias of B.1.1.529.3.2.2.2.6, S:T124I, ORF9b:A11V, G1696A, T23152C, South Africa, from sars-cov-2-variants/lineage-proposals#3480
+RE.2.7	Alias of B.1.1.529.3.2.2.2.7, N:T296I, C2638T, A15942G, A24361G, Kenya and South Africa
 RE.3	Alias of B.1.1.529.3.2.2.3, ORF1b:T2084I, from sars-cov-2-variants/lineage-proposals#3093
 RE.3.1	Alias of B.1.1.529.3.2.2.3.1, ORF1a:L3796I, ORF1b:L1681F
 RE.4	Alias of B.1.1.529.3.2.2.4, S:D1084Y, N:H300Y, South Africa/Portugal, from sars-cov-2-variants/lineage-proposals#3093
