@@ -6041,6 +6041,7 @@ XHF	Recombinant lineage of TA.1, RV.1.1.1 (breakpoint 23599-24603), from #3613
 XHG	Recombinant lineage of TJ.1, SZ.3.1 (breakpoint 22600-22819), from sars-cov-2-variants/lineage-proposals#3590
 XHH	Recombinant lineage of XFG.6.13.2, RK.1.2 (breakpoint 22792-22820), from sars-cov-2-variants/lineage-proposals#3622
 XHJ	Recombinant lineage of PJ.2.1, RC.5 (breakpoint 22930-22994), from #3296
+XHK	Recombinant lineage of TM.1, XFG.1.1.3 (breakpoint 26833-27797), from sars-cov-2-variants/lineage-proposals#3616
 *A.2.1	Withdrawn: Lineage with sequences predominantly from Panama
 *A.8	Withdrawn: Indian lineage merged with A.9
 *A.10	Withdrawn: Spanish lineage reassigned to A.5
