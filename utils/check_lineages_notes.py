@@ -4,6 +4,8 @@ If they match, exit with code 0.  If there are discrepancies, exit with code 1.
 """
 
 import csv
+from collections import Counter
+import subprocess
 import sys
 
 
@@ -14,13 +16,13 @@ lineages_ignore_not_in_csv = set(["B.1.1.529", "B.1.640", "BA.3.2"])
 
 
 def load_lineages(lineages_file):
-    lineages = set()
+    lineages = Counter()
     with open(lineages_file, 'r') as f:
         reader = csv.DictReader(f)
         for row in reader:
             lineage = row['lineage'].strip()
             if lineage:
-                lineages.add(lineage)
+                lineages[lineage] += 1
     return lineages
 
 
@@ -36,8 +38,31 @@ def load_notes(notes_file):
     return notes
 
 
+def warn_on_shrink(lineages_file, counts):
+    # Pre-commit hides unstaged edits. Compare the proposed file with HEAD.
+    if subprocess.run(["git", "rev-parse", "--verify", "--quiet", "HEAD"],
+                      stdout=subprocess.DEVNULL).returncode:
+        return
+    diff = subprocess.check_output(
+        ["git", "diff", "--no-color", "--no-ext-diff", "--no-textconv",
+         "--no-renames", "-U0", "HEAD", "--", lineages_file], text=True)
+    delta = Counter()
+    for line in diff.splitlines():
+        if line.startswith(("+", "-")) and "," in line:
+            lineage = line.rsplit(",", 1)[1].strip()
+            delta[lineage] += 1 if line[0] == "+" else -1
+    for lineage, change in sorted(delta.items()):
+        after = counts[lineage]
+        if change < 0 and 0 < after < 10:
+            print(f"WARNING {lineage} dropped from {after - change} to {after} direct assignments. "
+                  "Review whether more representative sequences are available.")
+
+
 def check_lineages_notes(lineages_file, notes_file):
-    csv = load_lineages(lineages_file)
+    counts = load_lineages(lineages_file)
+    if "--warn-on-shrink" in sys.argv:
+        warn_on_shrink(lineages_file, counts)
+    csv = set(counts)
     notes = load_notes(notes_file) - lineages_ignore_not_in_csv
 
     if csv == notes:
