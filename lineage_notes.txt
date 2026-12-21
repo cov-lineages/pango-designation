@@ -5784,6 +5784,7 @@ SW.2.1	Alias of XFG.6.3.3.2.1, S:N641K, from sars-cov-2-variants/lineage-proposa
 SW.2.1.1	Alias of XFG.6.3.3.2.1.1, ORF1a:R560C
 SW.2.1.2	Alias of XFG.6.3.3.2.1.2, ORF1b:A1231S
 SW.2.1.3	Alias of XFG.6.3.3.2.1.3, S:A1174V
+TT.1	Alias of XFG.6.3.3.2.1.3.1, S:K679R, ORF1a:S2030L, from #3287
 SW.3	Alias of XFG.6.3.3.3, S:S680P, ORF1a:A690V, from sars-cov-2-variants/lineage-proposals#3468
 XFG.6.4	ORF1a:T2611I
 XFG.6.5	C23758T
