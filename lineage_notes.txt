@@ -5865,6 +5865,14 @@ XFG.14.7	C17463T
 XFG.14.8	C9565T
 XFG.14.8.1	S:N532S, from sars-cov-2-variants/lineage-proposals#3466
 TA.1	Alias of XFG.14.8.1.1, S:Q613H, from sars-cov-2-variants/lineage-proposals#3466
+TA.1.1	Alias of XFG.14.8.1.1.1, ORF1a:D1323G, ORF1a:A2279T, S:F59V, ORF1a:E743D, ORF7a:A105V, from #3263
+TA.1.2	Alias of XFG.14.8.1.1.2, N:S26N, ORF1a:A1670T, from #3266
+TA.1.3	Alias of XFG.14.8.1.1.3, ORF8:S54*, ORF1a:H1160Y, from #3284
+TA.1.4	Alias of XFG.14.8.1.1.4, C17745T, ORF1b:A241V
+TA.1.5	Alias of XFG.14.8.1.1.5, ORF1a:L2062F
+TA.1.6	Alias of XFG.14.8.1.1.6, ORF1a:E1777D, ORF1b:K2200R, from sars-cov-2-variants/lineage-proposals#3624
+TA.1.7	Alias of XFG.14.8.1.1.7, S:G219D, from #3289
+TA.1.8	Alias of XFG.14.8.1.1.8, ORF1a:A516V, S:A684V, ORF1b:K151N, ORF1b:K1957R, ORF1b:S1958G, from #3264
 XFG.14.9	S:A1070T, on C203T branch
 XFG.14.10	S:V642G
 XFG.15	S:R681H, ORF1b:A1525S, ORF1b:T2432I, on C20178T branch
