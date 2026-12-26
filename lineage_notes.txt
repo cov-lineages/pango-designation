@@ -5221,10 +5221,10 @@ PQ.17.7.1	Alias of XDV.1.5.1.1.8.1.17.7.1, S:S680F, on A26046G branch, South Kor
 PQ.17.7.2	Alias of XDV.1.5.1.1.8.1.17.7.2, S:H445P, on A26046G branch, South Korea, from sars-cov-2-variants/lineage-proposals#2980
 RK.1	Alias of XDV.1.5.1.1.8.1.17.7.2.1, S:D420N, most with A12088G, from sars-cov-2-variants/lineage-proposals#2980
 RK.1.1	Alias of XDV.1.5.1.1.8.1.17.7.2.1.1, N:G238V, pre-A12088G
-RK.1.2	Alias of XDV.1.5.1.1.8.1.17.7.2.1.2, G7561A, T25345C
-RK.1.2.1	Alias of XDV.1.5.1.1.8.1.17.7.2.1.2.1, S:S446N, C11620T, on C7006T, T15264C, C18804T branch, from sars-cov-2-variants/lineage-proposals#3522
-RK.1.2.2	Alias of XDV.1.5.1.1.8.1.17.7.2.1.2.2, C1909T, C4999T, on C7006T, T15264C, C18804T branch
-RK.1.2.3	Alias of XDV.1.5.1.1.8.1.17.7.2.1.2.3, C5281T, on C7006T, T15264C, C18804T branch
+RK.1.2	Alias of XDV.1.5.1.1.8.1.17.7.2.1.2, G7561A, T25345C, most with C7006T, T15264C, C18804T
+RK.1.2.1	Alias of XDV.1.5.1.1.8.1.17.7.2.1.2.1, S:S446N, C11620T, from sars-cov-2-variants/lineage-proposals#3522
+RK.1.2.2	Alias of XDV.1.5.1.1.8.1.17.7.2.1.2.2, C1909T, C4999T
+RK.1.2.3	Alias of XDV.1.5.1.1.8.1.17.7.2.1.2.3, C5281T
 RK.1.2.4	Alias of XDV.1.5.1.1.8.1.17.7.2.1.2.4, N:M322I, S:K679R
 TQ.1	Alias of XDV.1.5.1.1.8.1.17.7.2.1.2.4.1, S:S680F
 RK.1.3	Alias of XDV.1.5.1.1.8.1.17.7.2.1.3, C16806T
@@ -5793,8 +5793,8 @@ XFG.6.4	ORF1a:T2611I
 XFG.6.5	C23758T
 XFG.6.5.1	S:S680Y, UK
 ST.1	Alias of XFG.6.5.1.1, S:A435S, from sars-cov-2-variants/lineage-proposals#3338
-ST.1.1	Alias of XFG.6.5.1.1.1, ORF3a:R6K, ORF3a:K21N, from #3259
-ST.1.2	Alias of XFG.6.5.1.1.2, ORF8:I9N, from #3292
+ST.1.1	Alias of XFG.6.5.1.1.1, ORF3a:R6K, ORF3a:K21N, on C13339T reversion branch, from #3259
+ST.1.2	Alias of XFG.6.5.1.1.2, ORF8:I9N, on C13339T reversion branch, from #3292
 XFG.6.6	ORF1a:T1881I, ORF3a:L94F, ORF3a:A110V, ORF10:N22D, from sars-cov-2-variants/lineage-proposals#2987
 XFG.6.7	ORF1b:A1291V, USA
 XFG.6.8	C583T, T6673C
@@ -6055,7 +6055,7 @@ XHD	Recombinant lineage of XFG.3.4.1, NB.1.8.1 (breakpoint 25793–28432)
 XHE	Recombinant lineage of PQ.16.1.1, PQ.2.7 (breakpoint 22995-25461)
 XHF	Recombinant lineage of TA.1+ORF1a:E1777D, RV.1.1.1 (breakpoint 23599-24603), from sars-cov-2-variants/lineage-proposals#3613
 XHG	Recombinant lineage of TJ.1, SZ.3.1 (breakpoint 22600-22819), from sars-cov-2-variants/lineage-proposals#3590
-XHH	Recombinant lineage of XFG.6.13.2, RK.1.2 (breakpoint 22792-22820), from sars-cov-2-variants/lineage-proposals#3622
+XHH	Recombinant lineage of XFG.6.13.2, RK.1.2.4 (breakpoint 22792-22820), from sars-cov-2-variants/lineage-proposals#3622
 XHJ	Recombinant lineage of PJ.2.1, RC.5 (breakpoint 22930-22994), from #3296
 XHK	Recombinant lineage of TM.1, XFG.1.1.3 (breakpoint 26833-27797), from sars-cov-2-variants/lineage-proposals#3616
 XHL	Recombinant lineage of XFG.23.1, TA.1.1, XFG.23.1 (breakpoints 2716-3259, 23635-24604)
